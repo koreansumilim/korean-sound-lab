@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://koreansumilim.github.io/korean-sound-lab/sitemap.xml

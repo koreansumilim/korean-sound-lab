@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://koreansumilim.github.io/korean-sound-lab/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreansumilim.github.io/korean-sound-lab/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreansumilim.github.io/korean-sound-lab/jp.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://koreansumilim.github.io/korean-sound-lab/de.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreansumilim.github.io/korean-sound-lab/"/>
+  </url>
+  <url><loc>https://koreansumilim.github.io/korean-sound-lab/en.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://koreansumilim.github.io/korean-sound-lab/jp.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://koreansumilim.github.io/korean-sound-lab/de.html</loc><lastmod>2026-12-25</lastmod></url>
+</urlset>

@@ -1,0 +1,300 @@
+{
+  "passed": 49,
+  "total": 49,
+  "results": [
+    {
+      "id": "D1",
+      "name": "12 sets / 33 unique items",
+      "ok": true,
+      "detail": "12 sets, 33 items"
+    },
+    {
+      "id": "D2",
+      "name": "all five tense letters covered (ㄲ ㄸ ㅃ ㅆ ㅉ)",
+      "ok": true,
+      "detail": "ㄷ · ㄸ · ㅌㅂ · ㅃ · ㅍㅅ · ㅆㅈ · ㅉ · ㅊㅂ · ㅃ · ㅍㄱ · ㄲ · ㅋㅅ · ㅆㄷ · ㄸ · ㅌㄱ · ㄲ · ㅋㅂ · ㅃ · ㅍㅈ · ㅉ · ㅊㅅ · ㅆ"
+    },
+    {
+      "id": "D3",
+      "name": "every item + tip has EN/JP/DE text",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "D4",
+      "name": "no mojibake / replacement chars in data & UI",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "D5",
+      "name": "German umlauts present (ä ö ü ß)",
+      "ok": true,
+      "detail": "ä=18 ö=44 ü=19 ß=15"
+    },
+    {
+      "id": "D6",
+      "name": "every set has plain+tense (and aspirated for 3-way)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A1",
+      "name": "66 word MP3s exist in ear-trainer-web/audio (normal + slow)",
+      "ok": true,
+      "detail": "0 missing; sizes 3116–8012 B"
+    },
+    {
+      "id": "A2",
+      "name": "audition reel exists",
+      "ok": true,
+      "detail": "469100 bytes"
+    },
+    {
+      "id": "W1",
+      "name": "index.html?lang=en: EN hero title",
+      "ok": true,
+      "detail": "Can your ear tell 달, 딸 and 탈 apart?"
+    },
+    {
+      "id": "W2",
+      "name": "12 set cards / 33 items / 99 play buttons (syllable + normal + slow per word)",
+      "ok": true,
+      "detail": "12 cards, 33 items, 99 play buttons"
+    },
+    {
+      "id": "W4",
+      "name": "fetch() sees all 66 audio files as 200 with real bytes",
+      "ok": true,
+      "detail": "66 fetched, bad=[]"
+    },
+    {
+      "id": "W5",
+      "name": "guide opens with 3 role cards + paper test steps",
+      "ok": true,
+      "detail": "3 roles, 14 list items"
+    },
+    {
+      "id": "W6",
+      "name": "tapping 딸 plays normal/ttal.mp3",
+      "ok": true,
+      "detail": "{'id': 'ttal', 'sp': 'normal'}"
+    },
+    {
+      "id": "W7",
+      "name": "slow button plays slow/ttal.mp3",
+      "ok": true,
+      "detail": "{'id': 'ttal', 'sp': 'slow'}"
+    },
+    {
+      "id": "W8",
+      "name": "Play set (s03: 살 → 쌀) plays through both words",
+      "ok": true,
+      "detail": "ssal"
+    },
+    {
+      "id": "W9",
+      "name": "JP toggle switches hero/meaning/lang",
+      "ok": true,
+      "detail": "ja / 月（つき）"
+    },
+    {
+      "id": "W10",
+      "name": "DE toggle switches hero/meaning/lang",
+      "ok": true,
+      "detail": "de / der Mond"
+    },
+    {
+      "id": "W11",
+      "name": "all [data-i18n] texts filled in EN/JP/DE",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "W12",
+      "name": "EN cross-promo shows 3 items (SeoulTap, K-Pop Fan Studio, Ko-fi)",
+      "ok": true,
+      "detail": "3 items"
+    },
+    {
+      "id": "W13",
+      "name": "disabled slots (pack/ad/tutor) render nothing",
+      "ok": true,
+      "detail": "[True, True, True]"
+    },
+    {
+      "id": "W14",
+      "name": "cross-promo links use verified live URLs",
+      "ok": true,
+      "detail": "['https://koreansumilim.github.io/seoul-transit-card-calc/', 'https://koreansumilim.github.io/kpop-fan-studio/', 'https://ko-fi.com/seoullocallab']"
+    },
+    {
+      "id": "W15",
+      "name": "JP promo = K-Pop + BOOTH; DE promo = 3 items",
+      "ok": true,
+      "detail": "jp=2 de=3"
+    },
+    {
+      "id": "W16",
+      "name": "pack CTA slot turns on with a link when enabled, hides again when off",
+      "ok": true,
+      "detail": "https://example.com/pack"
+    },
+    {
+      "id": "W17",
+      "name": "quiz tab shows intro with 4 bullets + slow-mode checkbox",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "W18",
+      "name": "quiz starts with 10 rounds, round 1 unanswered, audio auto-played",
+      "ok": true,
+      "detail": "n=10 target=bang"
+    },
+    {
+      "id": "W19",
+      "name": "before answering no option is marked correct/wrong",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "id": "W20",
+      "name": "correct answer → .feedback.good + correct option highlighted",
+      "ok": true,
+      "detail": "good=True bad=False"
+    },
+    {
+      "id": "W21",
+      "name": "wrong answer → .feedback.bad + chosen option is-wrong + tip shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "W22",
+      "name": "after 10 rounds result: 7/10, 70%, best streak 7, 3 weak",
+      "ok": true,
+      "detail": "{'score': 7, 'total': 10, 'accuracy': 70, 'bestStreak': 7, 'weakCount': 3}"
+    },
+    {
+      "id": "W23",
+      "name": "result headline shows 7 / 10",
+      "ok": true,
+      "detail": "7 / 10"
+    },
+    {
+      "id": "W24",
+      "name": "weak spot list lists the 3 missed pairs",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "id": "W25",
+      "name": "weak rows have pair replay buttons",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "id": "W26",
+      "name": "share card canvas drawn (1080×1080, non-blank)",
+      "ok": true,
+      "detail": "522110"
+    },
+    {
+      "id": "W27",
+      "name": "weak practice starts with 3 rounds from the missed sets (weak flag on)",
+      "ok": true,
+      "detail": "{'n': 3, 'weak': True}"
+    },
+    {
+      "id": "W28",
+      "name": "weak practice rounds = exactly the missed sets",
+      "ok": true,
+      "detail": "['s04', 's06', 's01'] vs ['s04', 's06', 's01']"
+    },
+    {
+      "id": "W29",
+      "name": "weak practice cleared (3/3) with 'All weak spots cleared' + before→now line",
+      "ok": true,
+      "detail": "(3, {'score': 0, 'total': 3}, True)"
+    },
+    {
+      "id": "W30",
+      "name": "no weak rows remain after a clean weak-practice round",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "id": "W31",
+      "name": "New 10-round quiz starts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "W32-en",
+      "name": "en.html: default en hero + lang + meta + canonical",
+      "ok": true,
+      "detail": "lang=en title=Korean Sound Lab — Free 된소리 Ear Training…"
+    },
+    {
+      "id": "W32-jp",
+      "name": "jp.html: default jp hero + lang + meta + canonical",
+      "ok": true,
+      "detail": "lang=ja title=Korean Sound Lab — 韓国語 濃音・激音 聞き分けクイズ（달・딸…"
+    },
+    {
+      "id": "W32-de",
+      "name": "de.html: default de hero + lang + meta + canonical",
+      "ok": true,
+      "detail": "lang=de title=Korean Sound Lab — 된소리 Hör-Quiz: 달 · 딸 ·…"
+    },
+    {
+      "id": "W33",
+      "name": "de.html quiz runs and gives German feedback",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "W34",
+      "name": "index.html#quiz opens the quiz view directly",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "M1",
+      "name": "mobile 390px: no horizontal overflow",
+      "ok": true,
+      "detail": "{'sw': 390, 'iw': 390}"
+    },
+    {
+      "id": "M2",
+      "name": "mobile: no element sticks out past the viewport",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "M3",
+      "name": "mobile quiz: start + answer + feedback works",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E1",
+      "name": "zero console errors during whole run",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "E2",
+      "name": "zero page errors during whole run",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "E3",
+      "name": "zero failed requests during whole run",
+      "ok": true,
+      "detail": "[]"
+    }
+  ]
+}
